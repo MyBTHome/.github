@@ -2,7 +2,7 @@
 
 A public showcase of my self-hosted homelab, automation pipelines, and late-night experiments—running on **Proxmox VE**, **TrueNAS**, **Ansible + Semaphore UI**, **Docker**, **Authentik**, and **OPNsense**.
 
-👉 **Explore the architecture & runbooks:** [https://github.com/MyBTHome/homelab-architecture](https://github.com)
+👉 **Explore the architecture & runbooks:** [MyBTHome Homelab Architecture](https://github.com/MyBTHome/homelab-architecture)
 
 ---
 
