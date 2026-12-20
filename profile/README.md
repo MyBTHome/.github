@@ -1,8 +1,8 @@
-### Welcome to the MyBTHome Homelab
+### Welcome to MyBTHome Digital Sandbox
 
-This GitHub organization hosts public documentation, architecture guides, and sanitized configuration runbooks for my self-hosted homelab—powered by **Proxmox VE**, **TrueNAS**, **Ansible + Semaphore UI**, **Docker**, **Authentik**, and **OPNsense**.
+A public showcase of my self-hosted homelab, automation pipelines, and late-night experiments—running on **Proxmox VE**, **TrueNAS**, **Ansible + Semaphore UI**, **Docker**, **Authentik**, and **OPNsense**.
 
-👉 **Explore the full architecture & runbooks:** [MyBTHome/homelab-architecture](https://github.com)
+👉 **Explore the architecture & runbooks:** [MyBTHome/homelab-architecture](https://github.com)
 
 ---
 
